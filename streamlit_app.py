@@ -17,7 +17,7 @@ def digest(html):
 if st.query_params.get("map") == "population":
     old_hash = digest(page)
     page = page.replace(
-        "const initial=new URLSearchParams(location.search).get('map')==='population'?'population':'castle';",
+        "const initial=new URLSearchParams(location.search).get('map')==='population'?'population':'task1';",
         "const initial='population';",
     )
 
