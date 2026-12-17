@@ -4,6 +4,12 @@
 
 Use your assigned ID to complete three trials. Each trial pairs a map with an instruction. Task0 and Task1 use the same map with different instructions. Task2, Task3 and Task4 each use a separate map. All four images are embedded in the test at their original resolution. Select **Enlarge map** to read the labels. Review your attempts, download the ZIP and give it to the facilitator if you agree to share it. The site does not collect responses.
 
+## Researcher workspace
+
+**[Open Graph lab](https://nvdewegh.github.io/map-relay/Graph-lab.html)**
+
+Explore a demonstration or choose **Open project** to view an annotated Graph lab HTML file or a saved JSON project. Choose **Import survey ZIP** to start a new analysis from a completed survey. The page reads files locally in your browser tab. Choose **Save project** before closing it. Keep participant files, saved projects and exports private.
+
 ## Free workshop
 
 **[Open the workshop](https://nvdewegh.github.io/map-relay/)**
