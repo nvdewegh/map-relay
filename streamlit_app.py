@@ -14,13 +14,13 @@ def digest(html):
     return base64.b64encode(hashlib.sha256(script.encode()).digest()).decode()
 
 
-if st.query_params.get("map") == "population":
+selected = st.query_params.get("map")
+if selected in ("Task0", "Task1", "Task2", "Task3", "Task4"):
     old_hash = digest(page)
     page = page.replace(
-        "const initial=new URLSearchParams(location.search).get('map')==='population'?'population':'task1';",
-        "const initial='population';",
+        "const selected=new URLSearchParams(location.search).get('map');",
+        f"const selected='{selected}';",
     )
-
     page = page.replace(old_hash, digest(page))
 
 # Use a fixed height because the inner layout is sized against its viewport.

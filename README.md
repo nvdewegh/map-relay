@@ -2,21 +2,19 @@
 
 **[Start the Dagstuhl test](https://nvdewegh.github.io/map-relay/Dagstuhl-test.html)**
 
-Use your assigned ID. Task 1 uses the same Dagstuhl basemap for everyone, embedded at its original resolution from `MapForTask1_BasemapDagstuhl.png`. Select **Enlarge map** to read the labels. At the end, download the results file and give it to the facilitator if you agree to share it. The site does not collect responses.
+Use your assigned ID to complete three trials. Each trial pairs a map with an instruction. Task0 and Task1 use the same map with different instructions. Task2, Task3 and Task4 each use a separate map. All four images are embedded in the test at their original resolution. Select **Enlarge map** to read the labels. Review your attempts, download the ZIP and give it to the facilitator if you agree to share it. The site does not collect responses.
 
 ## Free workshop
 
-**[Open the workshop](https://nvdewegh.github.io/map-relay/)** · [Start with the US population map](https://nvdewegh.github.io/map-relay/?map=population)
+**[Open the workshop](https://nvdewegh.github.io/map-relay/)**
 
-No GitHub account is required to participate. The two example maps are embedded in `index.html`. Use the source map on the left, write in the centre and add your AI reconstruction on the right.
-
-Describe a source map, reconstruct it with a chosen AI tool and compare both maps alongside the original text. The workshop uses a basemap of the Dagstuhl area and a map of US population change. Participants may also choose a local image.
+Use the task menu to preview the five map and instruction pairs. The workshop opens with Task0. Add `?map=Task1` to open a specific task. Send research participants the test link above so they receive their assigned trials.
 
 ## Open the app
 
 Open index.html in a modern browser for standalone use. To run Streamlit locally, install the packages with `python -m pip install -r requirements.txt`, then run `python -m streamlit run streamlit_app.py`.
 
-To use Streamlit Community Cloud, put the three application files in the same directory in a GitHub repository. Select the repository and branch on https://share.streamlit.io and choose streamlit_app.py as the entry point. Choose the audience in the app settings. The default map shows the Dagstuhl area. Add ?map=population to the published URL to start with the US map.
+To use Streamlit Community Cloud, put the three application files in the same directory in a GitHub repository. Select the repository and branch on https://share.streamlit.io and choose streamlit_app.py as the entry point. Choose the audience in the app settings.
 
 ## Run a round
 
